@@ -1,19 +1,20 @@
 @model IEnumerable<MVC2026.Produto>
+@{
+    ViewData["Title"] = "Cadastro de Produtos";
+}
 
-<h1>Cadastro de Produtos</h1>
+<h1 class="text-center text-primary display-1">Cadastro de Produtos</h1>
 
-<table>
+<table class="bg-black table table-dark table-hover">
     <thead>
         <tr>
-            <td>Id</td>
-            <td>Nome</td>
-            <td>Quantidade</td>
+            <td class="fw-bold fs-3">Nome</td>
+            <td class="fw-bold fs-3">Quantidade</td>
         </tr>
     </thead>
     <tbody>
         @foreach(var item in Model){
             <tr>
-                <td>@item.Id</td>
                 <td>@item.Nome</td>
                 <td>@item.Quantidade</td>
             </tr>
